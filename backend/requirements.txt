@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai
+apscheduler
+pydantic
+python-dotenv
+requests
